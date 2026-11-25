@@ -10,11 +10,16 @@ A dedicated repository containing my solutions to Data Structures and Algorithms
 - Clean Code: Well-documented Python implementation focused on optimal patterns (Two Pointers, Hash Maps, Sliding Window, etc.).
 
 📊 Progress Tracker
-- **Challenges Completed:** `1`
+- **Challenges Completed:** `6`
 
 LeetCode Solutions
-Started: Nov 2026 | Solved: 1 Easy
+Started: Nov 2026 | Solved: 6 Easy
 
 | # | Problem | Language | Approach | Difficulty |
 | :---: | :--- | :--- | :--- | :---: |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Python | Brute Force $\rightarrow$ Hash Map | Easy |
+| 2 | [Add Digits](https://leetcode.com/problems/add_digits/) | Python || Easy |
+| 3 | [Happy Number](https://leetcode.com/problems/happy_number/) | Python || Easy |
+| 4 | [Self Dividing Numbers](https://leetcode.com/problems/self_dividing_numbers/) | Python || Easy |
+| 5 | [Roman to Integer](https://leetcode.com/problems/roman_to_integer/) | Python || Easy |
+| 6 | [Longest Common Prefix](https://leetcode.com/problems/longest_common_prefix/) | Python || Easy |
