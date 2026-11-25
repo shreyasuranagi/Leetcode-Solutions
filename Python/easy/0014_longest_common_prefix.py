@@ -1,15 +1,12 @@
 # Problem: Two Sum (LeetCode #1)
-# Link: https://leetcode.com/problems/two-sum/
+# Link: https://leetcode.com/problems/longest-common-prefix/
 # Difficulty: Easy
 #
 # Description:
-# Given an array of integers nums and an integer target, return indices 
-# of the two numbers such that they add up to target. You may assume 
-# that each input would have exactly one solution.
+# Write a function to find the longest common prefix string amongst an array of strings.
 
-# Complexity:
-# Time: O(n) - Single pass through the hash map
-# Space: O(n) - Storing elements in the dictionary
+# If there is no common prefix, return an empty string "".
+
 
 class Solution:
     def longestCommonPrefix(self, strs: list[str]) -> str:
@@ -44,5 +41,18 @@ class Solution:
         return maxprefix
 
 
-# Solution explained:
+""" 
+# SOLUTION NOTES
 
+## Approach
+
+
+## Why this works
+
+
+## Complexity
+
+
+## What I learned
+
+"""
