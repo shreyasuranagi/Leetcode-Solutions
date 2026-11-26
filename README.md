@@ -10,9 +10,9 @@ A dedicated repository containing my solutions to Data Structures and Algorithms
 - Clean Code: Well-documented Python implementation focused on optimal patterns (Two Pointers, Hash Maps, Sliding Window, etc.).
 
 📊 Progress Tracker
-- **Challenges Completed:** `6`
+- **Challenges Completed: PYTHON** `6`
 
-LeetCode Solutions
+LeetCode Python Solutions
 Started: Nov 2026 | Solved: 6 Easy
 
 | # | Problem | Language | Approach | Difficulty |
@@ -23,3 +23,17 @@ Started: Nov 2026 | Solved: 6 Easy
 | 4 | [Self Dividing Numbers](https://leetcode.com/problems/self_dividing_numbers/) | Python || Easy |
 | 5 | [Roman to Integer](https://leetcode.com/problems/roman_to_integer/) | Python || Easy |
 | 6 | [Longest Common Prefix](https://leetcode.com/problems/longest_common_prefix/) | Python || Easy |
+| 7 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Python | without methods| Easy |
+
+
+
+
+📊 Progress Tracker
+- **Challenges Completed: SQL** `1`
+
+LeetCode SQL Solutions
+Started: Nov 2026 | Solved: 1 Easy 
+
+| # | Problem | Language | Approach | Difficulty |
+| :---: | :--- | :--- | :--- | :---: |
+| 1 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | Python | Left Outer Join | Easy |
