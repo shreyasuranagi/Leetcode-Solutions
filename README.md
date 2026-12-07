@@ -7,33 +7,35 @@ A dedicated repository containing my solutions to Data Structures and Algorithms
 💡 Solution StandardEvery solution file is self-contained and includes:
 - Problem Statement & Link: Brief description and reference URL.
 - Complexity Analysis: Explicit time and space complexity notes ($O(n)$, $O(1)$, etc.).
-- Clean Code: Well-documented Python implementation focused on optimal patterns (Two Pointers, Hash Maps, Sliding Window, etc.).
+- Clean Code: Well-documented Python implementation focused on optimal patterns
 
 📊 Progress Tracker
-- **Challenges Completed: PYTHON** `6`
+- **Challenges Completed: PYTHON** `9`
 
 LeetCode Python Solutions
-Started: Nov 2026 | Solved: 6 Easy
+Started: Nov 2026 | Solved: 9 Easy
 
-| # | Problem | Language | Approach | Difficulty |
+| # | Problem | Language | Type | Difficulty |
 | :---: | :--- | :--- | :--- | :---: |
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Python | Brute Force $\rightarrow$ Hash Map | Easy |
-| 2 | [Add Digits](https://leetcode.com/problems/add_digits/) | Python || Easy |
-| 3 | [Happy Number](https://leetcode.com/problems/happy_number/) | Python || Easy |
-| 4 | [Self Dividing Numbers](https://leetcode.com/problems/self_dividing_numbers/) | Python || Easy |
-| 5 | [Roman to Integer](https://leetcode.com/problems/roman_to_integer/) | Python || Easy |
-| 6 | [Longest Common Prefix](https://leetcode.com/problems/longest_common_prefix/) | Python || Easy |
-| 7 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Python | without methods| Easy |
-
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Python | Array | Easy |
+| 2 | [Add Digits](https://leetcode.com/problems/add_digits/) | Number || Easy |
+| 3 | [Happy Number](https://leetcode.com/problems/happy_number/) | Number || Easy |
+| 4 | [Self Dividing Numbers](https://leetcode.com/problems/self_dividing_numbers/) | Number || Easy |
+| 5 | [Roman to Integer](https://leetcode.com/problems/roman_to_integer/) | Number || Easy |
+| 6 | [Longest Common Prefix](https://leetcode.com/problems/longest_common_prefix/) | String || Easy |
+| 7 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | String | without methods| Easy |
+| 8 | [Missing number](https://leetcode.com/problems/missing-number/) | Array || Easy |
+| 9 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target//) | Array || Easy |
 
 
 
 📊 Progress Tracker
-- **Challenges Completed: SQL** `1`
+- **Challenges Completed: SQL** `2`
 
 LeetCode SQL Solutions
-Started: Nov 2026 | Solved: 1 Easy 
+Started: Nov 2026 | Solved: 2 Easy 
 
 | # | Problem | Language | Approach | Difficulty |
 | :---: | :--- | :--- | :--- | :---: |
-| 1 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | Python | Left Outer Join | Easy |
+| 1 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | SQL | Left Outer Join | Easy |
+| 2 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | SQL | Self join | Easy |
