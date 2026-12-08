@@ -10,10 +10,10 @@ A dedicated repository containing my solutions to Data Structures and Algorithms
 - Clean Code: Well-documented Python implementation focused on optimal patterns
 
 📊 Progress Tracker
-- **Challenges Completed: PYTHON** `9`
+- **Challenges Completed: PYTHON** `10`
 
 LeetCode Python Solutions
-Started: Nov 2026 | Solved: 9 Easy
+Started: Nov 2026 | Solved: 10 Easy
 
 | # | Problem | Language | Type | Difficulty |
 | :---: | :--- | :--- | :--- | :---: |
@@ -26,16 +26,19 @@ Started: Nov 2026 | Solved: 9 Easy
 | 7 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | String | without methods| Easy |
 | 8 | [Missing number](https://leetcode.com/problems/missing-number/) | Array || Easy |
 | 9 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target//) | Array || Easy |
+| 10 | [Reverse String](https://leetcode.com/problems/reverse-string/) | String || Easy |
+| 11 | [FizzBuzz](https://leetcode.com/problems/fizz-buzz/) | String || Easy |
 
 
 
 📊 Progress Tracker
-- **Challenges Completed: SQL** `2`
+- **Challenges Completed: SQL** `3`
 
 LeetCode SQL Solutions
-Started: Nov 2026 | Solved: 2 Easy 
+Started: Nov 2026 | Solved: 3 Easy 
 
 | # | Problem | Language | Approach | Difficulty |
 | :---: | :--- | :--- | :--- | :---: |
 | 1 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | SQL | Left Outer Join | Easy |
 | 2 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | SQL | Self join | Easy |
+| 3 | [Duplicate email](https://leetcode.com/problems/duplicate-emails/) | SQL | Group by | Easy |
