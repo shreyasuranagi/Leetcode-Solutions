@@ -10,10 +10,10 @@ A dedicated repository containing my solutions to Data Structures and Algorithms
 - Clean Code: Well-documented Python implementation focused on optimal patterns
 
 📊 Progress Tracker
-- **Challenges Completed: PYTHON** `10`
+- **Challenges Completed: PYTHON** `14`
 
 LeetCode Python Solutions
-Started: Nov 2026 | Solved: 10 Easy
+Started: Nov 2026 | Solved: 14 Easy
 
 | # | Problem | Language | Type | Difficulty |
 | :---: | :--- | :--- | :--- | :---: |
@@ -28,6 +28,10 @@ Started: Nov 2026 | Solved: 10 Easy
 | 9 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target//) | Array || Easy |
 | 10 | [Reverse String](https://leetcode.com/problems/reverse-string/) | String || Easy |
 | 11 | [FizzBuzz](https://leetcode.com/problems/fizz-buzz/) | String || Easy |
+| 12 | [Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Number || Easy |
+| 13 | [N unique integers sum up to zero](https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero/) | Number || Easy |
+| 14 | [Minimum Sum of Four Digit Number After Splitting Digits](https://leetcode.com/problems/minimum-sum-of-four-digit-number-after-splitting-digits/) | Number || Easy |
+
 
 
 
