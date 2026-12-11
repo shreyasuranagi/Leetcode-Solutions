@@ -36,13 +36,15 @@ Started: Nov 2026 | Solved: 14 Easy
 
 
 📊 Progress Tracker
-- **Challenges Completed: SQL** `3`
+- **Challenges Completed: SQL** `5`
 
 LeetCode SQL Solutions
-Started: Nov 2026 | Solved: 3 Easy 
+Started: Nov 2026 | Solved: 5 Easy 
 
 | # | Problem | Language | Approach | Difficulty |
 | :---: | :--- | :--- | :--- | :---: |
 | 1 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | SQL | Left Outer Join | Easy |
 | 2 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | SQL | Self join | Easy |
 | 3 | [Duplicate email](https://leetcode.com/problems/duplicate-emails/) | SQL | Group by | Easy |
+| 4 | [Customers who never order](https://leetcode.com/problems/customers-who-never-order/) | SQL | Left join | Easy |
+| 5 | [Game Play Analysis](https://leetcode.com/problems/game-play-analysis-i/submissions/2214888540/) | SQL | Group By | Easy |
