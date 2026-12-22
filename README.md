@@ -10,10 +10,10 @@ A dedicated repository containing my solutions to Data Structures and Algorithms
 - Clean Code: Well-documented Python implementation focused on optimal patterns
 
 📊 Progress Tracker
-- **Challenges Completed: PYTHON** `16`
+- **Challenges Completed: PYTHON** `18`
 
 LeetCode Python Solutions
-Started: Nov 2026 | Solved: 16 Easy
+Started: Nov 2026 | Solved: 18 Easy
 
 | # | Problem | Language | Type | Difficulty |
 | :---: | :--- | :--- | :--- | :---: |
@@ -33,6 +33,8 @@ Started: Nov 2026 | Solved: 16 Easy
 | 14 | [Minimum Sum of Four Digit Number After Splitting Digits](https://leetcode.com/problems/minimum-sum-of-four-digit-number-after-splitting-digits/) | Number || Easy |
 | 15 | [First Unique Character](https://leetcode.com/problems/first-unique-character-in-a-string/) | Strings || Easy |
 | 16 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Strings || Easy |
+| 17 | [Remove Element](https://leetcode.com/problems/remove-element/) | Arrays || Easy |
+| 18 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Arrays || Easy |
 
 
 
