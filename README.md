@@ -10,10 +10,10 @@ A dedicated repository containing my solutions to Data Structures and Algorithms
 - Clean Code: Well-documented Python implementation focused on optimal patterns
 
 📊 Progress Tracker
-- **Challenges Completed: PYTHON** `18`
+- **Challenges Completed: PYTHON** `20`
 
 LeetCode Python Solutions
-Started: Nov 2026 | Solved: 18 Easy
+Started: Nov 2026 | Solved: 20 Easy
 
 | # | Problem | Language | Type | Difficulty |
 | :---: | :--- | :--- | :--- | :---: |
@@ -35,6 +35,8 @@ Started: Nov 2026 | Solved: 18 Easy
 | 16 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Strings || Easy |
 | 17 | [Remove Element](https://leetcode.com/problems/remove-element/) | Arrays || Easy |
 | 18 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Arrays || Easy |
+| 19 | [Keyboard Row](https://leetcode.com/problems/keyboard-row/) | Strings || Easy |
+| 20 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Strings || Easy |
 
 
 
