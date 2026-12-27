@@ -10,10 +10,10 @@ A dedicated repository containing my solutions to Data Structures and Algorithms
 - Clean Code: Well-documented Python implementation focused on optimal patterns
 
 📊 Progress Tracker
-- **Challenges Completed: PYTHON** `20`
+- **Challenges Completed: PYTHON** `22`
 
 LeetCode Python Solutions
-Started: Nov 2026 | Solved: 20 Easy
+Started: Nov 2026 | Solved: 22 Easy
 
 | # | Problem | Language | Type | Difficulty |
 | :---: | :--- | :--- | :--- | :---: |
@@ -37,12 +37,14 @@ Started: Nov 2026 | Solved: 20 Easy
 | 18 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Arrays || Easy |
 | 19 | [Keyboard Row](https://leetcode.com/problems/keyboard-row/) | Strings || Easy |
 | 20 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Strings || Easy |
+| 21 | [Matrix Cells in Distance Order](https://leetcode.com/problems/matrix-cells-in-distance-order/) | Math || Easy |
+| 22 | [Reverse words in a string iii](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | String || Easy |
 
 
 
 
 📊 Progress Tracker
-- **Challenges Completed: SQL** `5`
+- **Challenges Completed: SQL** `7`
 
 LeetCode SQL Solutions
 Started: Nov 2026 | Solved: 5 Easy 
@@ -54,3 +56,5 @@ Started: Nov 2026 | Solved: 5 Easy
 | 3 | [Duplicate email](https://leetcode.com/problems/duplicate-emails/) | SQL | Group by | Easy |
 | 4 | [Customers who never order](https://leetcode.com/problems/customers-who-never-order/) | SQL | Left join | Easy |
 | 5 | [Game Play Analysis](https://leetcode.com/problems/game-play-analysis-i/submissions/2214888540/) | SQL | Group By | Easy |
+| 6 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | SQL | Joins | Easy |
+| 7 | [Bank Account Summary 2]( https://leetcode.com/problems/bank-account-summary-ii/) | SQL | Joins, Group by | Easy |
