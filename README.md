@@ -44,10 +44,10 @@ Started: Nov 2026 | Solved: 22 Easy
 
 
 📊 Progress Tracker
-- **Challenges Completed: SQL** `7`
+- **Challenges Completed: SQL** `9`
 
 LeetCode SQL Solutions
-Started: Nov 2026 | Solved: 5 Easy 
+Started: Nov 2026 | Solved: 9 Easy 
 
 | # | Problem | Language | Approach | Difficulty |
 | :---: | :--- | :--- | :--- | :---: |
@@ -58,3 +58,5 @@ Started: Nov 2026 | Solved: 5 Easy
 | 5 | [Game Play Analysis](https://leetcode.com/problems/game-play-analysis-i/submissions/2214888540/) | SQL | Group By | Easy |
 | 6 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | SQL | Joins | Easy |
 | 7 | [Bank Account Summary 2]( https://leetcode.com/problems/bank-account-summary-ii/) | SQL | Joins, Group by | Easy |
+| 8 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/) | SQL | Where | Easy |
+| 9 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | SQL | Join | Easy |
